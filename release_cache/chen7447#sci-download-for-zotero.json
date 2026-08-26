@@ -1,0 +1,20 @@
+{
+  "last_checked": "2026-08-26T01:59:31.285430+00:00",
+  "checked_releases": [
+    {
+      "tag": "v1.1.2",
+      "published_at": "2026-08-25T22:32:21Z",
+      "xpi_asset_id": 529875110,
+      "xpi_name": "sci-download.xpi",
+      "xpi_download_url": "https://github.com/chen7447/sci-download-for-zotero/releases/download/v1.1.2/sci-download.xpi",
+      "addon_id": "scidownload@chen",
+      "addon_name": "Sci-Download",
+      "addon_version": "1.1.2",
+      "addon_description": "Download PDF from Sci-Hub - Zotero Plugin",
+      "min_zotero_version": "6.999",
+      "max_zotero_version": "10.*",
+      "update_url": "https://github.com/chen7447/sci-download-for-zotero/releases/download/release/update.json",
+      "parse_success": true
+    }
+  ]
+}
